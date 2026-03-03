@@ -5,6 +5,11 @@ This project demonstrates DOM manipulation, event handling, and game logic imple
 
 ---
 
+🚀 Live Demo
+🔗 Deployed Project:
+https://kanha-dalai.github.io/Tic-Tac-Toe-Game/
+
+---
 ## 🚀 Features
 - ✅ Two-player turn-based gameplay
 - ✅ Win detection logic
